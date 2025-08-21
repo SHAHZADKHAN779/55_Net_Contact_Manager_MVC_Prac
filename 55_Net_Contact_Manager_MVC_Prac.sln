@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36327.8 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "55_Net_Contact_Manager_MVC_Prac", "55_Net_Contact_Manager_MVC_Prac\55_Net_Contact_Manager_MVC_Prac.csproj", "{675F2A3C-D5FD-4A8B-9A1D-CA5DBA7D5121}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{675F2A3C-D5FD-4A8B-9A1D-CA5DBA7D5121}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{675F2A3C-D5FD-4A8B-9A1D-CA5DBA7D5121}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{675F2A3C-D5FD-4A8B-9A1D-CA5DBA7D5121}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{675F2A3C-D5FD-4A8B-9A1D-CA5DBA7D5121}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D6E5214F-56DD-4B6F-BEDA-02FFCA252AED}
+	EndGlobalSection
+EndGlobal

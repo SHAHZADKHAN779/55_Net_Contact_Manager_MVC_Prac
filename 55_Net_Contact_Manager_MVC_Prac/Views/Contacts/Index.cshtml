@@ -1,0 +1,33 @@
+﻿@model List<ContactManager.Models.Contact>
+
+    <h1 class="text-red text-center">Contact List</h1>
+
+    <table class="table table-bordered">
+        <thead>
+            <tr>
+                <th>Id</th>
+                <th>Name</th>
+                <th>Email</th>
+                <th>Phone No</th>
+                <th>Address</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            @foreach (var contact in Model)
+            {
+            <tr>
+                <td>@contact.Id</td>
+                <td>@contact.Name</td>
+                <td>@contact.Email</td>
+                <td>@contact.Phone</td>
+                <td>@contact.Address</td>
+
+            </tr>
+            }
+        </tbody>
+    </table>
+
+    <p class=" text-center">
+    <a asp-action="Create" class="btn btn-success">➕ Add New Contact</a>
+    </p>
